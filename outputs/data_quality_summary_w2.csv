@@ -1,0 +1,9 @@
+Dataset,Issue,Finding,Treatment
+sessions,website_session_id uniqueness,All unique,None
+pageviews,"TRUNCATED at 1,048,575 rows",Excel row cap,Documented; pageviews not needed for main analysis
+sessions,UTM fields missing,"83,328 (17.6%)","Labeled as ""direct"" traffic"
+sessions,http_referer missing,"39,917 (8.4%)",Direct traffic; no action
+all files,Dates are strings,All 6 files,Parsed to datetime with %m/%d/%Y %H:%M
+all files,Duplicates,0 in all files,None needed
+products,No product category column,Only 4 products,Use product_name as category substitute
+all files,Currency,All USD,Prices directly comparable
